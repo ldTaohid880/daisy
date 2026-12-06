@@ -17,7 +17,7 @@
     "@daisy/css": "workspace:*",
     "@daisy/di": "workspace:*",
     "@daisy/model": "workspace:*",
-    "dompurify": "^3.3.0"
+    "dompurify": "^3.5.0"
   },
   "devDependencies": {
     "@daisy/test-utils": "workspace:*",
